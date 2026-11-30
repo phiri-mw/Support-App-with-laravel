@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Model;
 class Ticket extends Model
 {
     //
-     protected $fillable = [
+    protected $fillable = [
         'email',
         'phone_number',
         'image_path',
