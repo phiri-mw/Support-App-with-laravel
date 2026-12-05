@@ -26,7 +26,11 @@
                     @auth
                         <a href="{{ route('tickets.status') }}">
                             <button type="button" class="btn btn-outline-light me-2">View Status</button>
-                        </a>  
+                        </a>
+
+                        <a method="POST" href="{{ route('logout') }}">
+                            <button type="button"  class="btn btn-outline-light me-2">Logout</button>
+                        </a>
                     @else
                         
                         <a href="{{ route('login') }}">

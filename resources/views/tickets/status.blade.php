@@ -1,7 +1,6 @@
 @extends('tickets.home')
 
 @section('content')
-
     <div class="bd-example">
         <table class="table table-striped">
           <thead>
