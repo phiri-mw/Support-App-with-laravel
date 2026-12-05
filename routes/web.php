@@ -12,8 +12,9 @@ Route::post('/tickets', [TicketController::class, 'store'])->name('tickets.store
 // Route::resource('tickets', TicketController::class);
 
 Route::middleware(['auth', 'verified'])->group(function () {
-    Route::get('/tickets/status', [TicketController::class, 'view'])->name('tickets.status');
-    Route::get('/tickets/status', [TicketController::class, 'view'])->name('tickets.status');
+   Route::get('/tickets/status', [TicketController::class, 'view'])
+        ->name('tickets.status');
+
     Route::view('dashboard', 'dashboard')->name('dashboard');
 });
 
